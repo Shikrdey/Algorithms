@@ -1,4 +1,4 @@
-# Insertion Sort
+# 4. Insertion Sort
 # In each iteration, compare current element with previous and swap them when required
 
 def insertion_sort(L):

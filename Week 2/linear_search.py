@@ -1,4 +1,4 @@
-# Linear Naive Search
+# 1. Linear Naive Search
 # Args: L-list of numbers, v-searching number
 # Returns: Index i, if element is found else False
 

@@ -1,4 +1,4 @@
-# Selection Sort
+# 3. Selection Sort
 # Args: L-list of numbers
 # Retures: Sorted List
 

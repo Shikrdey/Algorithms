@@ -1,4 +1,4 @@
-# Binary Search
+# 2. Binary Search
 # Args: L-list of numbers, v-searching number
 # Pre-condition: Input list must be sorted
 # Returns: Index i, if element is found else False
