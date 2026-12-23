@@ -21,15 +21,17 @@ class Queue:
     def __str__(self):
         return str(self.queue)
 
-qe = Queue()
-qe.enqueue(10)
-qe.enqueue(20)
-qe.enqueue(30)
+if __name__=="__main__":
 
-print(qe.isempty()) # False
-print(qe.dequeue()) # 10
-print(qe.dequeue()) # 20
-print(qe.dequeue()) # 30
-print(qe.dequeue()) # None
+    qe = Queue()
+    qe.enqueue(10)
+    qe.enqueue(20)
+    qe.enqueue(30)
 
-print(qe.isempty()) # True
+    print(qe.isempty()) # False
+    print(qe.dequeue()) # 10
+    print(qe.dequeue()) # 20
+    print(qe.dequeue()) # 30
+    print(qe.dequeue()) # None
+
+    print(qe.isempty()) # True

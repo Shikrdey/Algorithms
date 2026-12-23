@@ -19,17 +19,18 @@ class Stack:
     def __str__(self):
         return str(self.stack)
 
+if __name__=="__main__":
+    
+    st = Stack()
+    st.push(10)
+    st.push(20)
+    st.push(30)
 
-st = Stack()
-st.push(10)
-st.push(20)
-st.push(30)
-
-print(st.isempty()) # False
-print(st) # [10, 20, 30]
-print(st.pop()) # 30
-print(st.pop()) # 20
-print(st.pop()) # 10
-print(st.pop()) # None
-print(st.isempty()) # True
+    print(st.isempty()) # False
+    print(st) # [10, 20, 30]
+    print(st.pop()) # 30
+    print(st.pop()) # 20
+    print(st.pop()) # 10
+    print(st.pop()) # None
+    print(st.isempty()) # True
         
