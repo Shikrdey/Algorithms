@@ -17,6 +17,8 @@ def BFSList(AList, start_vertex):
                 q.enqueue(adj_vertex)
     return visited
 
-AList = {0: [1, 2], 1: [3, 4], 2: [4, 3], 3: [4], 4: []}
+if __name__=="__main__":
 
-print(BFSList(AList, 0)) # {0: True, 1: True, 2: True, 3: True, 4: True}
+    AList = {0: [1, 2], 1: [3, 4], 2: [4, 3], 3: [4], 4: []}
+
+    print(BFSList(AList, 0)) # {0: True, 1: True, 2: True, 3: True, 4: True}
